@@ -1,17 +1,17 @@
 # Probability-and-Statistics
 Implementations of the computer assignments for the Engineering Probability and Statistics course
 
-##CA0
+## CA0
 
 A brief introduction to python
 
-##CA1
+## CA1
 
  Hidden Markov models
 
  Sites Rating Analysis 
 
- ##CA2
+ ## CA2
 
  Basic Probability Theory
 
